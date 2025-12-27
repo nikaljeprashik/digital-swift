@@ -1,0 +1,8 @@
+{
+  "name": "DigitalSwift Creator Hub",
+  "description": "An exclusive portal for creators and influencers to collaborate with DigitalSwift, featuring an AI-powered partnership strategist.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
